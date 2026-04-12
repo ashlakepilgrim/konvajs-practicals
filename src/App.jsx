@@ -267,10 +267,10 @@ function App() {
                       y={shape.y}
                       radius={shape.radius}
                       draggable={shape.draggable}
-                      fill={"yellow"}
-                      stroke={"orange"}
+                      fill={"#B0BEC5"}
+                      stroke={"#607D8B"}
                       strokeWidth={2}
-                      onMouseEnter={() => {document.body.style.cusror = "pointer"}}
+                      onMouseEnter={() => {document.body.style.cursor = "pointer"}}
                       onMouseLeave={() => {document.body.style.cursor = "default"}}
                       dragBoundFunc={(pos) => {
                         const node = shapeRefs.current[shape.id].current;
