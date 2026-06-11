@@ -10,7 +10,7 @@
     "preview": "vite preview"
   },
   "dependencies": {
-    "konva": "^10.0.12",
+    "konva": "^10.3.0",
     "react": "^19.2.0",
     "react-dom": "^19.2.0",
     "react-konva": "^19.2.1"
